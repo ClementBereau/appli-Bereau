@@ -1,0 +1,6 @@
+{
+  "name": "Compteur de Points",
+  "description": "Une application mobile tactile et intuitive pour marquer et suivre vos points à chaque clic.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
